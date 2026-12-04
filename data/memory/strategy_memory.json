@@ -125,9 +125,6 @@
   ],
   "observations": [
     {
-      "text": "Reviewed 2026-10-15: 3 pick(s), hit rate 1.0, avg excess vs QQQ 2.481%."
-    },
-    {
       "text": "Reviewed 2026-10-16: 3 pick(s), hit rate 0.0, avg excess vs QQQ -1.654%."
     },
     {
@@ -243,6 +240,9 @@
     },
     {
       "text": "Made 2 paper pick(s) in risk_on regime."
+    },
+    {
+      "text": "Reviewed 2026-12-03: 2 pick(s), hit rate 0.0, avg excess vs QQQ -5.274%."
     }
   ],
   "deprecated_rules": [],
@@ -255,8 +255,8 @@
   },
   "recent_performance": {
     "last_5_days_hit_rate": 0.0,
-    "last_20_days_vs_benchmark": -1.213,
+    "last_20_days_vs_benchmark": -5.274,
     "common_failure_mode": null
   },
-  "run_counter": 103
+  "run_counter": 104
 }
